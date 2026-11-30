@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Results (contain face images and videos)
+results*/
+
+# Videos and images
+*.avi
+*.mp4
+*.jpg
+*.png
+
+# Dataset
+Data/
+
+
+# Archives (results.zip contains face videos)
+*.zip
+
+# Editor settings
+.vscode/
