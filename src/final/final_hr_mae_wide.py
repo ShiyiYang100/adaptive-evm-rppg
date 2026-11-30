@@ -40,7 +40,7 @@ METHODS = [
     ("adp_full", "Adaptive (ours)", "#eb6834"),
 ]
 
-# Read the same final-test MAE values as fin_figures.py
+# Read the same final-test MAE values as final_figures.py
 d = {}
 n_subj = None
 with open(in_path, encoding="utf-8-sig", newline="") as f:
