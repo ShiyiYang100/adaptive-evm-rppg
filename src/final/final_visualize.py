@@ -33,7 +33,7 @@ from adp_evm import region_boxes, pyr_down, alpha_map, shift_box, PYR_LEVEL, LOW
 from adp_config import SPATIAL_BLUR_SIGMA, ALPHA_MATCH, M0, REGION_NAMES, VARIANTS  
 
 # Settings
-SUBJECT = "subject8"                 # test subject used for the visual examples
+SUBJECT = "subject5"                 # test subject used for the visual examples
 CONDITIONS = ["clean", "motion", "illum"]
 FIXED_ALPHA = 50                     # fixed EVM shown next to ours
 FRAME_SEC = {"clean": 10.0, "illum": 10.0}   # time of the still frame; motion: frame with the largest M
