@@ -1,0 +1,86 @@
+Paired comparison on the TEST subjects (36 subjects): Adaptive (ours) vs each method
+  diff   = median over subjects of (ours - other); negative = ours lower (better)
+  better = subjects where ours is lower; worse = subjects where ours is higher
+  p      = Wilcoxon signed-rank (two-sided); p_holm = Holm-corrected within the condition
+
+Per-subject window HR error (BPM)
+---------------------------------
+[clean]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36    -0.06       19     17    0.1920    1.0000
+  Fixed EVM, alpha=10           36     0.01       14     22    0.0854    0.5981
+  Fixed EVM, alpha=50           36    -0.01       20     15    0.8957    1.0000
+  Fixed EVM, alpha=100          36    -0.00       19     16    0.7309    1.0000
+  Fixed, alpha=35 (matched)     36    -0.00       18     18    0.6247    1.0000
+  Ablation: headroom only       36     0.00       15     16    0.4217    1.0000
+  Ablation: no headroom         36     0.00       16     16    0.9404    1.0000
+[motion]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36     0.01       14     21    0.1449    0.2898
+  Fixed EVM, alpha=10           36    -2.61       25     11    0.0015    0.0092 *
+  Fixed EVM, alpha=50           36    -1.42       25     11    0.0260    0.0800
+  Fixed EVM, alpha=100          36    -2.12       26     10    0.0192    0.0800
+  Fixed, alpha=35 (matched)     36    -1.62       23     13    0.0160    0.0800
+  Ablation: headroom only       36    -4.97       28      8    0.0000    0.0001 *
+  Ablation: no headroom         36     0.00        1      1    0.6547    0.6547
+[illum]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36     0.01       18     18    0.8584    1.0000
+  Fixed EVM, alpha=10           36     0.37       11     24    0.0026    0.0103 *
+  Fixed EVM, alpha=50           36    -1.89       30      6    0.0000    0.0000 *
+  Fixed EVM, alpha=100          36    -2.16       30      6    0.0000    0.0000 *
+  Fixed, alpha=35 (matched)     36    -1.08       27      9    0.0029    0.0103 *
+  Ablation: headroom only       36     0.00       10      9    0.5732    1.0000
+  Ablation: no headroom         36    -1.06       28      7    0.0008    0.0039 *
+[motion_illum]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36     0.00       13     21    0.1796    0.3591
+  Fixed EVM, alpha=10           36    -2.67       25     11    0.0002    0.0007 *
+  Fixed EVM, alpha=50           36    -3.79       27      9    0.0001    0.0003 *
+  Fixed EVM, alpha=100          36    -6.76       29      7    0.0000    0.0000 *
+  Fixed, alpha=35 (matched)     36    -4.39       28      8    0.0000    0.0001 *
+  Ablation: headroom only       36    -4.39       31      5    0.0000    0.0000 *
+  Ablation: no headroom         36     0.00        2      1    0.2850    0.3591
+
+Per-subject clipped ROI values (%)
+----------------------------------
+[clean]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36     0.02        0     36    0.0000    0.0000 *
+  Fixed EVM, alpha=10           36     0.01       12     24    0.9320    0.9320
+  Fixed EVM, alpha=50           36    -0.73       36      0    0.0000    0.0000 *
+  Fixed EVM, alpha=100          36    -3.21       36      0    0.0000    0.0000 *
+  Fixed, alpha=35 (matched)     36    -0.32       34      2    0.0000    0.0000 *
+  Ablation: headroom only       36    -0.00       34      0    0.0000    0.0000 *
+  Ablation: no headroom         36    -0.56       36      0    0.0000    0.0000 *
+[motion]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36     0.00        0      3    0.1088    0.2176
+  Fixed EVM, alpha=10           36    -3.24       36      0    0.0000    0.0000 *
+  Fixed EVM, alpha=50           36   -40.66       36      0    0.0000    0.0000 *
+  Fixed EVM, alpha=100          36   -61.87       36      0    0.0000    0.0000 *
+  Fixed, alpha=35 (matched)     36   -29.20       36      0    0.0000    0.0000 *
+  Ablation: headroom only       36    -0.05       36      0    0.0000    0.0000 *
+  Ablation: no headroom         36     0.00        3      0    0.1088    0.2176
+[illum]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36     0.03        0     36    0.0000    0.0000 *
+  Fixed EVM, alpha=10           36    -0.40       25     11    0.0000    0.0000 *
+  Fixed EVM, alpha=50           36   -11.86       36      0    0.0000    0.0000 *
+  Fixed EVM, alpha=100          36   -34.57       36      0    0.0000    0.0000 *
+  Fixed, alpha=35 (matched)     36    -6.31       35      1    0.0000    0.0000 *
+  Ablation: headroom only       36    -0.00       30      0    0.0000    0.0000 *
+  Ablation: no headroom         36   -10.06       36      0    0.0000    0.0000 *
+[motion_illum]
+  vs                             n     diff   better  worse         p    p_holm
+  No magnification              36     0.00        0      9    0.0077    0.0154 *
+  Fixed EVM, alpha=10           36    -4.18       36      0    0.0000    0.0000 *
+  Fixed EVM, alpha=50           36   -43.83       36      0    0.0000    0.0000 *
+  Fixed EVM, alpha=100          36   -66.91       36      0    0.0000    0.0000 *
+  Fixed, alpha=35 (matched)     36   -31.28       36      0    0.0000    0.0000 *
+  Ablation: headroom only       36    -0.04       36      0    0.0000    0.0000 *
+  Ablation: no headroom         36     0.00        8      0    0.0117    0.0154 *
+
+* = significant at 0.05 after Holm correction
+
+Consistency check: dev subjects in final vs dev run, largest per-subject window-MAE difference = 0.0000 BPM (OK, identical)

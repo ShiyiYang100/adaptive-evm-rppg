@@ -1,0 +1,265 @@
+Final results (final run)
+
+================================================
+TEST subjects (not used for tuning): 36 subjects
+================================================
+
+Window HR error, MAE (BPM) - lower is better
+--------------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      2.90          5.81          3.33          6.02
+Fixed EVM, alpha=10                   1.68         10.84          2.08         11.04
+Fixed EVM, alpha=50                   1.93          8.94          5.78         11.28
+Fixed EVM, alpha=100                  2.17          8.62          7.37         12.92
+Fixed, alpha=35 (matched)             1.84          9.53          4.52         11.49
+Ablation: headroom only               2.26         11.64          2.61         12.63
+Ablation: no headroom                 2.08          6.11          5.11          6.27
+Adaptive (ours)                       2.11          6.13          2.74          6.24
+
+Video HR error, MAE (BPM) - lower is better
+-------------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      2.49          5.36          2.73          5.39
+Fixed EVM, alpha=10                   1.21         11.03          1.62         11.02
+Fixed EVM, alpha=50                   1.50          8.56          5.19         11.28
+Fixed EVM, alpha=100                  1.87          8.61          6.76         13.22
+Fixed, alpha=35 (matched)             1.47          9.19          4.12         11.34
+Ablation: headroom only               1.99         11.93          2.18         12.96
+Ablation: no headroom                 1.59          5.60          4.80          5.76
+Adaptive (ours)                       1.68          5.59          2.16          5.81
+
+Clipped ROI values (%) - lower is better
+----------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.00          0.00          0.00          0.00
+Fixed EVM, alpha=10                   0.20          3.65          0.58          4.69
+Fixed EVM, alpha=50                   2.44         38.27         11.35         41.76
+Fixed EVM, alpha=100                  6.33         60.02         33.54         65.15
+Fixed, alpha=35 (matched)             1.45         27.36          6.17         29.94
+Ablation: headroom only               0.02          0.06          0.03          0.04
+Ablation: no headroom                 1.35          0.01          9.11          0.03
+Adaptive (ours)                       0.02          0.00          0.03          0.00
+
+Pulse-band visibility (%)
+-------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.11          0.14          0.15          0.24
+Fixed EVM, alpha=10                   0.88          2.90          1.10          3.99
+Fixed EVM, alpha=50                   4.05          8.18          5.09         12.01
+Fixed EVM, alpha=100                  7.81          9.72          8.75         15.14
+Fixed, alpha=35 (matched)             2.86          7.05          3.61         10.33
+Ablation: headroom only               3.07          1.45          2.63          2.25
+Ablation: no headroom                 3.60          0.19          4.69          0.32
+Adaptive (ours)                       2.94          0.19          2.61          0.32
+
+Remaining in-band variation (%)
+-------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.19          0.31          0.72          0.73
+Fixed EVM, alpha=10                   1.35          8.09          7.17         10.29
+Fixed EVM, alpha=50                   6.23         22.39         32.21         31.48
+Fixed EVM, alpha=100                 10.85         27.63         57.13         39.59
+Fixed, alpha=35 (matched)             4.41         19.11         23.18         25.93
+Ablation: headroom only               4.20          4.08         13.46          5.73
+Ablation: no headroom                 5.50          0.41         29.17          0.83
+Adaptive (ours)                       3.98          0.41         13.40          0.83
+
+Background change (%) - lower is better
+---------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                     0.000         0.000         0.000         0.000
+Fixed EVM, alpha=10                  1.776        14.048         7.863        15.948
+Fixed EVM, alpha=50                  7.354        38.708        37.436        51.011
+Fixed EVM, alpha=100                12.827        49.442        65.193        73.765
+Fixed, alpha=35 (matched)            0.000         0.000         0.000         0.000
+Ablation: headroom only              0.000         0.000         0.000         0.000
+Ablation: no headroom                0.625         0.053         1.430         0.057
+Adaptive (ours)                      0.463         0.045         0.735         0.049
+
+Mean amplification factor alpha
+-------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                       0.0           0.0           0.0           0.0
+Fixed EVM, alpha=10                   10.0          10.0          10.0          10.0
+Fixed EVM, alpha=50                   50.0          50.0          50.0          50.0
+Fixed EVM, alpha=100                 100.0         100.0         100.0         100.0
+Fixed, alpha=35 (matched)             35.0          35.0          35.0          35.0
+Ablation: headroom only               43.6           7.1          23.4           6.6
+Ablation: no headroom                 44.5           0.4          44.2           0.4
+Adaptive (ours)                       42.4           0.4          33.4           0.4
+
+==================================================
+DEVELOPMENT subjects (used for tuning): 6 subjects
+==================================================
+
+Window HR error, MAE (BPM) - lower is better
+--------------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      8.26          9.29          7.85         10.40
+Fixed EVM, alpha=10                   1.43         21.18          1.94         20.40
+Fixed EVM, alpha=50                   1.60         13.38          4.77         20.50
+Fixed EVM, alpha=100                  1.92         11.91          7.05         21.29
+Fixed, alpha=35 (matched)             1.50         15.53          3.52         18.11
+Ablation: headroom only               2.68         19.82          1.99         20.21
+Ablation: no headroom                 1.73          9.61          3.69         11.08
+Adaptive (ours)                       2.50          9.61          1.85         10.91
+
+Video HR error, MAE (BPM) - lower is better
+-------------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      7.81          9.45          8.18         10.22
+Fixed EVM, alpha=10                   1.26         21.70          1.59         21.24
+Fixed EVM, alpha=50                   1.42         13.23          5.45         21.60
+Fixed EVM, alpha=100                  1.85         12.17          7.96         22.68
+Fixed, alpha=35 (matched)             1.42         15.86          4.31         18.52
+Ablation: headroom only               2.53         20.42          2.15         21.26
+Ablation: no headroom                 1.58         10.00          4.10         11.62
+Adaptive (ours)                       2.38         10.00          1.88         11.38
+
+Clipped ROI values (%) - lower is better
+----------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.00          0.00          0.00          0.00
+Fixed EVM, alpha=10                   0.47          3.09          0.60          3.60
+Fixed EVM, alpha=50                   7.78         33.94         12.87         37.06
+Fixed EVM, alpha=100                 15.93         56.29         35.54         61.66
+Fixed, alpha=35 (matched)             5.04         23.47          7.31         25.50
+Ablation: headroom only               0.04          0.06          0.04          0.05
+Ablation: no headroom                 5.69          0.00          9.29          0.00
+Adaptive (ours)                       0.04          0.00          0.04          0.00
+
+Pulse-band visibility (%)
+-------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.12          0.16          0.13          0.19
+Fixed EVM, alpha=10                   0.93          3.58          1.01          3.62
+Fixed EVM, alpha=50                   4.08         10.36          4.42         11.27
+Fixed EVM, alpha=100                  7.75         12.81          7.13         13.19
+Fixed, alpha=35 (matched)             2.91          9.02          3.20          9.74
+Ablation: headroom only               3.36          2.42          3.30          2.66
+Ablation: no headroom                 3.54          0.20          3.83          0.26
+Adaptive (ours)                       3.07          0.20          3.10          0.26
+
+Remaining in-band variation (%)
+-------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.38          0.49          0.77          0.83
+Fixed EVM, alpha=10                   2.29          7.43          7.78         10.34
+Fixed EVM, alpha=50                   9.03         19.72         34.65         33.10
+Fixed EVM, alpha=100                 15.36         23.91         58.32         45.42
+Fixed, alpha=35 (matched)             6.72         17.28         24.69         25.93
+Ablation: headroom only               5.45          4.90         15.42          8.64
+Ablation: no headroom                 7.53          0.59         29.28          0.97
+Adaptive (ours)                       5.14          0.59         15.19          0.97
+
+Background change (%) - lower is better
+---------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                     0.000         0.000         0.000         0.000
+Fixed EVM, alpha=10                  1.784        12.083         7.694        14.133
+Fixed EVM, alpha=50                  7.244        34.422        36.488        47.394
+Fixed EVM, alpha=100                12.262        44.648        64.686        70.686
+Fixed, alpha=35 (matched)            0.000         0.000         0.000         0.000
+Ablation: headroom only              0.000         0.000         0.000         0.000
+Ablation: no headroom                0.810         0.052         1.406         0.065
+Adaptive (ours)                      0.540         0.052         0.793         0.060
+
+Mean amplification factor alpha
+-------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                       0.0           0.0           0.0           0.0
+Fixed EVM, alpha=10                   10.0          10.0          10.0          10.0
+Fixed EVM, alpha=50                   50.0          50.0          50.0          50.0
+Fixed EVM, alpha=100                 100.0         100.0         100.0         100.0
+Fixed, alpha=35 (matched)             35.0          35.0          35.0          35.0
+Ablation: headroom only               37.3           8.3          25.0           7.8
+Ablation: no headroom                 41.8           0.3          41.3           0.4
+Adaptive (ours)                       37.7           0.3          32.6           0.4
+
+=========================
+ALL subjects: 42 subjects
+=========================
+
+Window HR error, MAE (BPM) - lower is better
+--------------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      3.67          6.31          3.98          6.65
+Fixed EVM, alpha=10                   1.64         12.32          2.06         12.38
+Fixed EVM, alpha=50                   1.88          9.58          5.63         12.60
+Fixed EVM, alpha=100                  2.14          9.09          7.33         14.12
+Fixed, alpha=35 (matched)             1.79         10.40          4.37         12.45
+Ablation: headroom only               2.32         12.81          2.52         13.72
+Ablation: no headroom                 2.03          6.61          4.90          6.97
+Adaptive (ours)                       2.17          6.63          2.61          6.91
+
+Video HR error, MAE (BPM) - lower is better
+-------------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      3.25          5.94          3.51          6.08
+Fixed EVM, alpha=10                   1.21         12.56          1.62         12.48
+Fixed EVM, alpha=50                   1.49          9.23          5.23         12.76
+Fixed EVM, alpha=100                  1.87          9.12          6.93         14.57
+Fixed, alpha=35 (matched)             1.46         10.14          4.15         12.37
+Ablation: headroom only               2.06         13.14          2.18         14.15
+Ablation: no headroom                 1.59          6.23          4.70          6.59
+Adaptive (ours)                       1.78          6.22          2.12          6.61
+
+Clipped ROI values (%) - lower is better
+----------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.00          0.00          0.00          0.00
+Fixed EVM, alpha=10                   0.24          3.57          0.58          4.53
+Fixed EVM, alpha=50                   3.20         37.65         11.57         41.09
+Fixed EVM, alpha=100                  7.70         59.49         33.83         64.65
+Fixed, alpha=35 (matched)             1.96         26.80          6.33         29.30
+Ablation: headroom only               0.02          0.06          0.04          0.05
+Ablation: no headroom                 1.97          0.01          9.14          0.03
+Adaptive (ours)                       0.02          0.00          0.03          0.00
+
+Pulse-band visibility (%)
+-------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.11          0.14          0.15          0.23
+Fixed EVM, alpha=10                   0.88          2.99          1.09          3.84
+Fixed EVM, alpha=50                   4.05          8.18          4.99         12.01
+Fixed EVM, alpha=100                  7.81          9.89          8.25         15.14
+Fixed, alpha=35 (matched)             2.86          7.11          3.52         10.33
+Ablation: headroom only               3.07          1.49          2.71          2.25
+Ablation: no headroom                 3.60          0.19          4.54          0.31
+Adaptive (ours)                       2.94          0.19          2.66          0.31
+
+Remaining in-band variation (%)
+-------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                      0.20          0.35          0.73          0.73
+Fixed EVM, alpha=10                   1.38          8.00          7.33         10.29
+Fixed EVM, alpha=50                   6.29         22.00         32.54         31.55
+Fixed EVM, alpha=100                 11.43         27.28         57.13         39.78
+Fixed, alpha=35 (matched)             4.48         18.93         23.45         25.93
+Ablation: headroom only               4.27          4.27         13.70          5.81
+Ablation: no headroom                 5.75          0.42         29.17          0.84
+Adaptive (ours)                       4.06          0.42         13.65          0.84
+
+Background change (%) - lower is better
+---------------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                     0.000         0.000         0.000         0.000
+Fixed EVM, alpha=10                  1.777        13.767         7.839        15.689
+Fixed EVM, alpha=50                  7.338        38.095        37.301        50.495
+Fixed EVM, alpha=100                12.747        48.757        65.121        73.325
+Fixed, alpha=35 (matched)            0.000         0.000         0.000         0.000
+Ablation: headroom only              0.000         0.000         0.000         0.000
+Ablation: no headroom                0.652         0.053         1.426         0.058
+Adaptive (ours)                      0.474         0.046         0.743         0.050
+
+Mean amplification factor alpha
+-------------------------------
+method                               clean        motion         illum  motion_illum
+No magnification                       0.0           0.0           0.0           0.0
+Fixed EVM, alpha=10                   10.0          10.0          10.0          10.0
+Fixed EVM, alpha=50                   50.0          50.0          50.0          50.0
+Fixed EVM, alpha=100                 100.0         100.0         100.0         100.0
+Fixed, alpha=35 (matched)             35.0          35.0          35.0          35.0
+Ablation: headroom only               42.7           7.3          23.6           6.8
+Ablation: no headroom                 44.1           0.4          43.8           0.4
+Adaptive (ours)                       41.7           0.4          33.3           0.4

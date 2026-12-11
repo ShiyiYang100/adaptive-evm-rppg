@@ -1,25 +1,16 @@
-# Virtual environment
 .venv/
-
-# Python cache
+.vscode/
 __pycache__/
 *.pyc
-
-# Results (contain face images and videos)
-results*/
-
-# Videos and images
+Data/
+*.zip
 *.avi
 *.mp4
 *.jpg
-*.png
 
-# Dataset
-Data/
-
-
-# Archives (results.zip contains face videos)
-*.zip
-
-# Editor settings
-.vscode/
+# results: only keep aggregated summary and report figures
+results*/
+!results_final/
+results_final/*
+!results_final/summary/
+!results_final/figures/
